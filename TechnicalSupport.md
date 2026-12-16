@@ -41,11 +41,11 @@ The Mail app on this device needs to be signed in. If you see a message that no 
 
 Chinese and English both open the same page.
 
-- [Privacy Policy](https://github.com/linygredfge213232/support/blob/main/privacy)
-- [Terms of Use](https://github.com/linygredfge213232/support/blob/main/Agreement)
-- [Usage Policy](https://github.com/linygredfge213232/support/blob/main/UsagePolicy)
-- [Membership Agreement](https://github.com/linygredfge213232/support/blob/main/Membership)
-- [Third-Party Sharing List](https://github.com/linygredfge213232/support/blob/main/ThirdParty)
-- [Personal Information Collection List](https://github.com/linygredfge213232/support/blob/main/Information)
+- [Privacy Policy](https://linygredfge213232.github.io/support/privacy)
+- [Terms of Use](https://linygredfge213232.github.io/support/Agreement)
+- [Usage Policy](https://linygredfge213232.github.io/support/UsagePolicy)
+- [Membership Agreement](https://linygredfge213232.github.io/support/Membership)
+- [Third-Party Sharing List](https://linygredfge213232.github.io/support/ThirdParty)
+- [Personal Information Collection List](https://linygredfge213232.github.io/support/Information)
 
 ICP filing number: 粤ICP备2022083123号-4A
