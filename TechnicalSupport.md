@@ -41,11 +41,11 @@ The Mail app on this device needs to be signed in. If you see a message that no 
 
 Chinese and English both open the same page.
 
-- [Privacy Policy](https://linygredfge213232.github.io/support/privacy)
-- [Terms of Use](https://linygredfge213232.github.io/support/Agreement)
-- [Usage Policy](https://linygredfge213232.github.io/support/UsagePolicy)
-- [Membership Agreement](https://linygredfge213232.github.io/support/Membership)
-- [Third-Party Sharing List](https://linygredfge213232.github.io/support/ThirdParty)
-- [Personal Information Collection List](https://linygredfge213232.github.io/support/Information)
+- [Privacy Policy](https://linygredfge213232.github.io/Desktop-Countdown/privacy)
+- [Terms of Use](https://linygredfge213232.github.io/Desktop-Countdown/Agreement)
+- [Usage Policy](https://linygredfge213232.github.io/Desktop-Countdown/UsagePolicy)
+- [Membership Agreement](https://linygredfge213232.github.io/Desktop-Countdown/Membership)
+- [Third-Party Sharing List](https://linygredfge213232.github.io/Desktop-Countdown/ThirdParty)
+- [Personal Information Collection List](https://linygredfge213232.github.io/Desktop-Countdown/Information)
 
 ICP filing number: 粤ICP备2022083123号-4A
