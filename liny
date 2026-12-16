@@ -1,54 +1,51 @@
-# 桌面倒计时
+# Desktop Countdown
 
-Countdown — 记录每一个值得期待的日子。
+Countdown — keep every day worth looking forward to.
 
-把生日、旅行、考试这些日子钉在首页和桌面小组件上，打开就能看到还剩多少天。
+Pin birthdays, trips, and exams on the home screen and as a desktop widget, so you can see how many days are left the moment you open it.
 
-有使用问题、建议或合作事宜，发邮件即可，我们会尽快回复。
+Questions, suggestions, or partnership inquiries: send an email and we will reply as soon as we can.
 
-**邮箱：** [755429160@qq.com](mailto:755429160@qq.com)
+**Email:** [755429160@qq.com](mailto:755429160@qq.com)
 
-也可以在 App 里打开 **设置 → 联系我们**，选择问题类型并填写说明后提交，会唤起系统邮箱，邮件会发到上面这个地址。
+You can also open **Settings → Contact Us** in the app, choose a topic, write a note, and submit. That opens the system Mail app and sends the message to the address above.
 
-## 界面
+## What you can do
 
-<p align="center">
-  <img src="未命名文件夹/332x720bb.png" width="220" alt="首页：置顶与倒计时列表" />
-  <img src="未命名文件夹/332x720bb4.png" width="220" alt="分类：把日子收进不同分类" />
-  <img src="未命名文件夹/332x720bb1.png" width="220" alt="设置：小组件、提醒与小工具" />
-</p>
+- **Countdowns and count-ups.** Save a date that is still ahead, or see how long one has already passed. Pin the ones that matter.
+- **Categories.** Keep study, life, travel, birthdays, and the rest in separate folders, and browse them like a notebook.
+- **Home Screen widget.** Put one countdown on the Home Screen and see the days without opening the app.
+- **Reminders and tools.** Manage reminders in Settings, and use the small extras: a decision picker, to-dos, and check-ins.
 
-## 可以做什么
+## Add a countdown to the Home Screen
 
-- **倒计时与正计时。** 记下将要到来的日子，也可以看已经过去多久。重要的可以置顶。
-- **分类。** 学习、生活、旅行、生日等分类分开存放，找的时候按本子翻。
-- **桌面小组件。** 把一张倒计时放到主屏幕，不用打开 App 也能看到天数。
-- **提醒与小工具。** 设置里可以管理提醒，也有小决定、待办、打卡等顺手工具。
+1. Touch and hold an empty spot on the Home Screen, then tap **Add Widget**.
+2. Find **Desktop Countdown**, choose a size, and tap Add.
+3. Touch and hold the widget, then tap **Edit Widget**.
+4. Tap to choose the countdown you want to show.
 
-## 如何把倒计时加到桌面
+If the widget does not update, check that the system allows this app to use widgets, then open the app and confirm the countdown is still there.
 
-1. 长按桌面空白处，点 **添加小组件**。
-2. 找到 **桌面倒计时**，选择要放上桌面的尺寸，点添加。
-3. 长按这个小组件，点 **编辑小组件**。
-4. 点选取，选中要展示的那一条倒计时。
+## FAQ
 
-小组件没有更新时，先确认系统设置里允许该 App 使用小组件，再回到 App 里看这条倒计时是否还在。
+**Will my data be lost?**  
+Countdowns are stored on this device. Before you switch phones or reinstall, back up your data in Settings, then restore it from the backup file.
 
-## 常见问题
+**Can I get something back after I delete it?**  
+Deleted items go to the trash first. Open **Settings → Trash** to restore anything that is still there.
 
-**数据会丢吗？**  
-倒计时保存在这台设备上。换机或重装前，请在设置里先做数据备份，再用备份文件恢复。
+**The email will not send?**  
+The Mail app on this device needs to be signed in. If you see a message that no mail app is installed, add a mail account in system Settings, or write directly to [755429160@qq.com](mailto:755429160@qq.com). Include your device model, system version, and app version so we can look into it.
 
-**删错了能找回来吗？**  
-删除会先进入回收站。打开 **设置 → 回收站**，可以还原还留在里面的内容。
+## Policies
 
-**邮件发不出去？**  
-需要本机已登录「邮件」App。若提示未安装邮箱，请先在系统设置里添加一个邮箱账户，或直接给 [755429160@qq.com](mailto:755429160@qq.com) 写信。来信时写上机型、系统版本和 App 版本，方便排查。
+Chinese and English both open the same page.
 
-## 协议
+- [Privacy Policy](https://github.com/linygredfge213232/support/blob/main/privacy)
+- [Terms of Use](https://github.com/linygredfge213232/support/blob/main/Agreement)
+- [Usage Policy](https://github.com/linygredfge213232/support/blob/main/UsagePolicy)
+- [Membership Agreement](https://github.com/linygredfge213232/support/blob/main/Membership)
+- [Third-Party Sharing List](https://github.com/linygredfge213232/support/blob/main/ThirdParty)
+- [Personal Information Collection List](https://github.com/linygredfge213232/support/blob/main/Information)
 
-- [隐私政策](https://mebcy.xyz/app/ios/chinese/privacy.html) · [Privacy](https://mebcy.xyz/app/ios/english/privacy-en.html)
-- [用户协议](https://mebcy.xyz/app/ios/chinese/terms.html) · [Terms](https://mebcy.xyz/app/ios/english/terms-en.html)
-- [使用政策](https://mebcy.xyz/app/ios/chinese/usage-policy.html)
-
-ICP 备案号：粤ICP备2022083123号-4A
+ICP filing number: 粤ICP备2022083123号-4A
