@@ -1,4 +1,3 @@
-
 Privacy Policy
 
 Updated: 2026-09-12  Effective: 2025-02-26
@@ -20,6 +19,9 @@ No. 	Permission 	How it is obtained 	Purpose
 2. Third-Party SDK Services
 
 SDK name: Umeng Analytics SDK. Purpose of collection: app operation statistics and analysis. Scope of personal information collected: device information (IMEI / MAC / Android ID / IDFA / OAID / OpenUDID / GUID / SIM IMSI / ICCID), location information, network information, and the gravity sensor. SDK privacy policy: https://www.umeng.com/page/policy
+
+Payment processor: Apple StoreKit (Apple Inc.). Purpose: in-app purchase of the permanent membership and “Restore Purchases”. When you buy the permanent membership, or when you use “Restore Purchases” to restore a purchase you already made, Apple Inc. processes the payment and the restore request through StoreKit. We do not collect your payment card number or your Apple ID password. This processing is used only for that purchase and for restoring it. Apple’s privacy policy: https://www.apple.com/legal/privacy/
+
 2. How We Protect Personal Information
 
 (1) We take the security of your personal information very seriously. We will try to take reasonable security measures, both technical and organizational, to protect your personal information and to prevent the information you provide from being misused or, without authorization, accessed, publicly disclosed, used, modified, damaged, lost, or leaked.
